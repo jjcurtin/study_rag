@@ -110,6 +110,52 @@ ragnar_chunks_view(match02_c)
 ragnar_store_insert(store, match02_c)
 ```
 
+## Project Match 03
+
+```{r}
+match03 <- read_as_markdown("manuals/match03_redact.pdf")
+
+#View full  
+#cat(as.character(match02))
+
+#Chunking
+match03_c <- markdown_chunk(
+  match03,
+  target_size = 1600,
+  target_overlap = .2
+)
+
+#View
+cat(match03_c$text[1])
+ragnar_chunks_view(match03_c)
+
+#Insert document chunks
+ragnar_store_insert(store, match03_c)
+```
+
+## Project Match 06
+
+```{r}
+match06 <- read_as_markdown("manuals/match06_redact.pdf")
+
+#View full  
+#cat(as.character(match02))
+
+#Chunking
+match06_c <- markdown_chunk(
+  match06,
+  target_size = 1600,
+  target_overlap = .2
+)
+
+#View
+cat(match06_c$text[1])
+ragnar_chunks_view(match06_c)
+
+#Insert document chunks
+ragnar_store_insert(store, match06_c)
+```
+
 ## Brief Counselling
 
 ```{r}
@@ -128,6 +174,38 @@ bcmd_c <- markdown_chunk(
 #View
 cat(bcmd_c$text[1])
 ragnar_chunks_view(bcmd_c)
+
+#Insert document chunks
+ragnar_store_insert(store, bcmd_c)
+```
+
+## Tip 35
+
+```{r}
+library(reticulate)
+
+py_run_string('
+from markitdown import MarkItDown
+def convert_clean(path):
+    text = MarkItDown().convert(path).text_content
+    return text.replace("\\x00", "")
+')
+
+tip35 <- py$convert_clean("manuals/35_redact.pdf")
+
+ #View full  
+#cat(as.character(tip_35))
+
+#Chunking
+tip35_c <- markdown_chunk(
+  tip35,
+  target_size = 1600,
+  target_overlap = .2
+)
+
+#View
+cat(tip35_c$text[1])
+ragnar_chunks_view(tip35_c)
 
 #Insert document chunks
 ragnar_store_insert(store, bcmd_c)
