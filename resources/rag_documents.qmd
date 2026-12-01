@@ -50,5 +50,11 @@
   - Gerard J. Connors, Carlo C. DiClemente, Mary Marden Velasquez, and Dennis M. Donovan
 - [Treating Addiction, 2nd Edition](https://www.guilford.com/books/Treating-Addiction/Miller-Forcehimes-Zweben/9781462540440)
   - William R. Miller, Alyssa A. Forcehimes, and Allen Zweben
+- [Motivational Interviewing, 4th](https://www.guilford.com/books/Motivational-Interviewing/Miller-Rollnick/9781462552795)
+  - Wiliam R. Miller, Stephen Rollnick
+- [Building Motivational Interviewing Skills, 2nd](https://www.guilford.com/books/Building-Motivational-Interviewing-Skills/David-Rosengren/9781462532063)
+  - David B. Rosengren
+- [Motivational Interviewing and CBT](https://www.guilford.com/books/Motivational-Interviewing-and-CBT/Naar-Safren/9781462553778)
+  - Sylvie Naar, Steven A. Safren
 
 ## Books - Might Include
