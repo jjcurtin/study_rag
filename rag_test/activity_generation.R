@@ -80,4 +80,18 @@ paste0(
   "\n\n",
   "Output:\n", as.character(response)
 ) |> 
-  writeLines("output/emotion_regulation_anger.txt")
+  writeLines("output/emotion_regulation_anger_new.txt")
+
+
+# testing 
+
+prompt <- "Create a one-page worksheet-style recovery activity for someone trying to keep motivated to maintain abstinance. The activity should include 2 to 4 brief fill-in prompts. Responses should be short enough to complete directly on a handout."
+
+response <- chat$chat(prompt)
+
+paste0(
+  "User Prompt:\n", prompt,
+  "\n\n",
+  "Output:\n", as.character(response)
+) |> 
+  writeLines("output/maintenance_abstinance.txt")
