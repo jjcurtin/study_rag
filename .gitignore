@@ -51,3 +51,4 @@ rsconnect/
 .DS_Store
 rag_test/.DS_Store
 .Rproj.user
+rag_test/manuals/.DS_Store

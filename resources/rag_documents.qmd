@@ -5,7 +5,8 @@
 - [Project MATCH](https://www.niaaa.nih.gov/publications/project-match-monograph-series)
   - Vol 1-3
   - Vol 6: improving compliance with alcoholism treatment
-  - Vol 7: Strategies for facilitating protocol compliance in alcoholism treatment research
+  - CUT: flipped through and not as relevant
+    - Vol 7: Strategies for facilitating protocol compliance in alcoholism treatment research
 - [Brief Counseling for Marijuana Dependence: A Manual for Treating Adults](https://library.samhsa.gov/product/brief-counseling-marijuana-dependence-manual-treating-adults/sma15-4211)
 - [Counselor's Treatment Manual MATRIX](https://library.samhsa.gov/sites/default/files/sma13-4152.pdf)
   - There's also the Client Manual, but it has the same overlapping materials
