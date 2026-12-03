@@ -2,49 +2,22 @@ User Prompt:
 Create a one-page worksheet-style recovery activity for someone trying to keep motivated to maintain abstinance. The activity should include 2 to 4 brief fill-in prompts. Responses should be short enough to complete directly on a handout.
 
 Output:
-# My Reasons for Staying Abstinent
+# Keep My Reasons Close
 
-**Time:** 5 to 10 minutes  
-**Goal:** Connect abstinence with what matters most to you.
+Motivation can change from day to day. When it drops, clear reasons and small next steps can help you stay with your plan. This worksheet is not about being perfect. It is about choosing what matters and acting on it today.
 
-Motivation can change from day to day. That does not mean you have failed. This activity helps you remember your own reasons for recovery and choose one small step that supports them.
+**1. One reason I want to maintain abstinence is:**  
+____________________________________________________________
 
-## 1. Remember what matters
+**2. If I maintain abstinence, one change I hope to protect or build is:**  
+____________________________________________________________
 
-Think about the life you want to build. Choose one value, such as health, family, trust, freedom, work, or peace.
+**3. When motivation is low, one small action I can take today is:**  
+____________________________________________________________
 
-**A value I want my life to show is:**  
-__________________________________________________
+☐ I will do this action by: _________________________________
 
-**Staying abstinent helps me move toward this value by:**  
-__________________________________________________
+**4. A person, place, or reminder that can help me stay connected to my reasons is:**  
+____________________________________________________________
 
-## 2. Look at your progress
-
-Name one change, strength, or sober moment you have already had. It can be small.
-
-**One recovery strength I have shown is:**  
-__________________________________________________
-
-## 3. Make a plan for today
-
-Choose one action that supports abstinence during the next 24 hours.
-
-☐ Avoid a person, place, or situation that could trigger use  
-☐ Use a healthy activity when an urge appears  
-☐ Reach out to a safe support  
-☐ Review my reasons for recovery  
-☐ Attend a recovery or treatment activity  
-☐ Other: __________________________________________
-
-**My action today will be:**  
-__________________________________________________
-
-## Confidence check
-
-From **0 to 10**, how confident are you that you can take this action?  
-**0  1  2  3  4  5  6  7  8  9  10**
-
-If your number is low, make the action smaller or add one support. Every sober choice gives you more information about what helps you maintain recovery.
-
-*Based on motivational interviewing, values exercises, change planning, and confidence rulers described in SAMHSA TIP 35 and SAMHSA TIP 65.*【SAMHSA TIP 35, “Personal Rulers Worksheet” and “Develop a Change Plan”; SAMHSA TIP 65, “Hopes and Dreams,” “Values Exercises,” and “Self-Efficacy”】
+Source: *SAMHSA TIP 35: Enhancing Motivation for Change in Substance Use Disorder Treatment*, “Motivational Interviewing” section.

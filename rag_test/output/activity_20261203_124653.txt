@@ -1,0 +1,26 @@
+User Prompt:
+Create a one-page worksheet-style recovery activity for someone working on: spotting triggers that lead to cravings.
+Include exactly 4 brief fill-in prompts. Responses must be short enough to complete directly on a handout.
+
+Output:
+# Spot Your Craving Triggers
+
+Cravings often follow a pattern. A trigger is a person, place, feeling, thought, or event that raises the urge to use. Spotting the pattern early gives you more choices. You do not need to judge the trigger or blame yourself. Just gather clear information.
+
+Think of one recent craving. Keep each answer short.
+
+**1. Where were you, and who was around?**  
+__________________________________________________
+
+**2. What happened right before the craving started?**  
+__________________________________________________
+
+**3. What feeling or body signal did you notice?**  
+__________________________________________________
+
+**4. What thought or need came with the craving?**  
+__________________________________________________
+
+After writing, circle the answer that seems most connected to the craving. That is the trigger to watch for first.
+
+*Source: Relapse Prevention Therapy, “Identifying High-Risk Situations and Triggers”*

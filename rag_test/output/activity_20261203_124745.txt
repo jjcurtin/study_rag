@@ -1,0 +1,24 @@
+User Prompt:
+Create a one-page worksheet-style recovery activity for someone working on: coping with feeling deprived or left out.
+Include exactly 4 brief fill-in prompts. Responses must be short enough to complete directly on a handout.
+
+Output:
+# When I Feel Left Out
+
+Feeling deprived can bring thoughts like, “Everyone else gets to have fun,” or “I’m missing out.” These thoughts can increase cravings or make recovery feel unfair. Pausing helps you name what you need instead of acting on the urge. A need might be comfort, fun, connection, rest, or choice. You can meet that need in a safer way.
+
+Think of one recent moment when you felt left out. Write a few words for each prompt.
+
+**1. What was happening, and who seemed included?**  
+__________________________________________________
+
+**2. What did I feel I was missing?**  
+__________________________________________________
+
+**3. What need was underneath that feeling?**  
+__________________________________________________
+
+**4. One safe way I can meet that need today is:**  
+__________________________________________________
+
+*Source: Relapse Prevention Therapy, “Identifying High-Risk Situations and Triggers”*
