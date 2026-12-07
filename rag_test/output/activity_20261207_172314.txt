@@ -1,0 +1,107 @@
+User Prompt:
+Create a therapeutic activity for an individual seeking to strengthen their motivation to change their alcohol use.
+
+Output:
+# My Reasons for Change: A Motivation Worksheet
+
+Changing alcohol use is a personal decision. You may feel pulled in two directions. Part of you may like what alcohol provides, while another part has concerns or wants something different. This mixed feeling is common. You do not have to decide everything today.
+
+This worksheet helps you notice your own reasons, connect them with what matters to you, and identify one small next step.
+
+## 1. What matters to me?
+
+Choose up to three areas that are important to you right now.
+
+- [ ] Physical or emotional health  
+- [ ] Family or close relationships  
+- [ ] Work, school, or goals  
+- [ ] Money or housing  
+- [ ] Freedom and independence  
+- [ ] Trust and being dependable  
+- [ ] Sleep, energy, or mood  
+- [ ] Safety  
+- [ ] Spiritual, cultural, or community life  
+- [ ] Other: ______________________________
+
+Of the areas you checked, which matters most right now?
+
+**My most important value or goal:**  
+____________________________________________________________
+
+**Why does this matter to me?**  
+____________________________________________________________  
+____________________________________________________________
+
+## 2. Notice both sides
+
+Alcohol may have benefits, such as helping you relax, feel social, or take your mind off stress. It may also create costs or move you away from what matters. Write honestly. There are no “right” answers.
+
+| What I get from continuing to drink as I do now | Concerns I have about continuing |
+|---|---|
+|  |  |
+|  |  |
+|  |  |
+
+Now consider possible change. Change could mean reducing use, stopping, taking a break, or exploring another goal that fits you.
+
+| Possible benefits of changing my alcohol use | Possible challenges or losses |
+|---|---|
+|  |  |
+|  |  |
+|  |  |
+
+Look over your answers. Which reason for change feels strongest or most personal?
+
+**My strongest reason for change is:**  
+____________________________________________________________  
+____________________________________________________________
+
+## 3. Connect the reason to my values
+
+Complete this sentence:
+
+**If I made a change in my alcohol use, it might help me move closer to**  
+____________________________________________________________
+
+**One sign that I was moving in that direction would be**  
+____________________________________________________________
+
+## 4. Check importance and confidence
+
+Circle one number for each question.
+
+**How important is it to make some change in my alcohol use right now?**  
+0  1  2  3  4  5  6  7  8  9  10  
+Not at all important                                             Extremely important
+
+**How confident am I that I could take one small step?**  
+0  1  2  3  4  5  6  7  8  9  10  
+Not at all confident                                             Completely confident
+
+If your confidence is below 7, ask yourself: **What might raise it by one point?**
+
+____________________________________________________________
+
+## 5. Choose one small step
+
+I am willing to consider this step:
+
+____________________________________________________________
+
+This step fits my values because:
+
+____________________________________________________________
+
+I will decide for myself what happens next. I can learn from what works, what is difficult, and what I want to try differently.
+
+---
+
+## Source documentation
+
+**Primary therapeutic domain:** Motivation for change  
+**Selected skill/concept:** Motivational interviewing, decisional balance, values clarification, and importance/confidence rulers
+
+- **SAMHSA TIP 35, *Enhancing Motivation for Change in Substance Use Disorder Treatment*, Chapter 3, “Four Processes of MI,” chunk 1284, doc_id 7.** Supports exploring discrepancies between personal values and substance use while respecting autonomy.
+- **SAMHSA TIP 35, Chapter 5, “From Contemplation to Preparation: Increasing Commitment,” chunks 1364–1372, doc_id 7.** Supports normalizing ambivalence, decisional balancing, exploring pros and cons, connecting values with change, and emphasizing personal choice.
+- **SAMHSA TIP 65, *Counseling Approaches To Promote Recovery From Problematic Substance Use and Related Issues*, Chapter 2, chunk 1768, doc_id 8, and Chapter 3, chunk 1864, doc_id 8.** Supports using decisional balancing to explore benefits and drawbacks of substance use and change, with attention to core values and autonomy.
+- **COMBINE Behavioral Intervention Manual, Phase 1, section 2.8, chunk 2522, doc_id 9, and Appendix D, chunk 2937, doc_id 9.** Supports importance, confidence, and readiness rulers as motivational reflection tools.

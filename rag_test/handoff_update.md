@@ -1,3 +1,112 @@
+# RAG Activity Generation: Technical Addendum — 2026-12-07
+
+## Proposed upgrade: hybrid keyword and semantic retrieval
+
+**Status:** Proposed, not implemented or tested. This addendum updates the
+retrieval issue identified in session 1 and the outstanding technical work in
+session 2. The previous handoffs are preserved below.
+
+### Current limitation and rationale
+
+- `manual.duckdb` was built with `embed = NULL` and an FTS/BM25 index only.
+  Retrieval is therefore keyword-based. Increasing `top_k` to 14 does not
+  enable semantic retrieval.
+- Add embeddings and a vector similarity search (VSS) index while retaining
+  the FTS index. BM25 is useful for exact clinical terminology; semantic
+  retrieval may better connect participant descriptions with relevant clinical
+  concepts expressed differently in treatment manuals.
+- Use Azure OpenAI `text-embedding-3-small` (or the corresponding Azure
+  deployment name) as the proposed embedding model. The deployment must
+  exist and be accessible; the chat model deployment alone is insufficient.
+- Build a separate `manual_hybrid.duckdb` for comparison. Do not overwrite
+  the existing keyword-only store. Keep the source corpus and chunking
+  parameters constant initially to isolate the retrieval change.
+
+### Implementation plan
+
+1. In `rag_generation.qmd`, check `packageVersion("ragnar")` and confirm
+   `embed_azure_openai()` is available. Set Azure credentials securely in
+   environment variables (including in any later session that opens the
+   store). Do not persist the API key in the embedding function or store.
+2. Test the Azure embedding endpoint before rebuilding the corpus:
+
+   ```r
+   test_embedding <- ragnar::embed_azure_openai(
+     x = "Managing alcohol cravings",
+     model = "text-embedding-3-small"
+   )
+   dim(test_embedding)  # expected 1 x 1536 with default dimensions
+   ```
+
+   `model` must match the actual Azure deployment name. Configure
+   `AZURE_OPENAI_ENDPOINT` and `AZURE_OPENAI_API_KEY` securely; use the
+   base resource endpoint expected by Ragnar, not a chat completions URL.
+3. Create a new store with an embedding function that reads credentials
+   at runtime (rather than capturing credential values):
+
+   ```r
+   store <- ragnar_store_create(
+     "manual_hybrid.duckdb",
+     embed = function(x) ragnar::embed_azure_openai(
+       x, model = "text-embedding-3-small"
+     ),
+     overwrite = FALSE
+   )
+   ```
+
+4. Reuse existing PDF extraction and Markdown chunking
+   (`target_size = 1600`, `target_overlap = 0.2`). Insert the chunks using
+   `ragnar_store_insert(store, chunks)`; the configured embedding function
+   generates embeddings automatically. Build both indexes after insertion:
+
+   ```r
+   ragnar_store_build_index(store, type = c("vss", "fts"))
+   ```
+
+   Rebuild indexes after adding further chunks.
+5. In `activity_generation.R`, connect to the new store and register the
+   retrieval tool once on the chat object:
+
+   ```r
+   store <- ragnar_store_connect("manual_hybrid.duckdb")
+   ragnar_register_tool_retrieve(chat, store, top_k = 14)
+   ```
+
+   The high-level `ragnar_retrieve()` combines BM25 and VSS results when
+   both are available. `top_k` is per method: 14 may yield up to 28 chunks
+   before deduplication and any applicable overlap merging. Results are not
+   jointly reranked by default. Reassess retrieval volume and relevance
+   before finalizing `top_k` for the study.
+
+### Validation and remaining work
+
+- Compare keyword-only, semantic-only and hybrid retrieval using identical
+  queries on the same hybrid store before testing generated activities:
+
+  ```r
+  query <- "Managing the desire to drink when overwhelmed"
+  ragnar_retrieve_bm25(store, query, top_k = 5)
+  ragnar_retrieve_vss(store, query, top_k = 5)
+  ragnar_retrieve(store, query, top_k = 5)
+  ```
+
+- Inspect clinical relevance, coverage, duplication and context burden across
+  craving, motivation and emotion regulation. Compare with the original
+  keyword-only baseline; do not assume hybrid retrieval is superior without
+  testing. Record model/deployment, package version, index types and `top_k`.
+- Programmatic retrieval logs and source metadata remain outstanding.
+- No changes to the R scripts, stores, or system prompts were made in this
+  addendum. Azure credentials, installed package version and deployment
+  availability have not been verified locally. Code is a proposed starting
+  point, not an executed pipeline.
+
+Ragnar documentation (checked 2026-12-07):
+- https://ragnar.tidyverse.org/reference/embed_azure_openai.html
+- https://ragnar.tidyverse.org/reference/ragnar_store_build_index.html
+- https://ragnar.tidyverse.org/reference/ragnar_retrieve.html
+
+---
+
 # RAG Activity Generation: Handoff Notes — Session 2
 
 Last updated: 2026-12-07 (end of session 2)

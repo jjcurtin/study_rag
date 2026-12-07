@@ -1,0 +1,78 @@
+User Prompt:
+Create a therapeutic activity for an individual seeking to better manage cravings to drink alcohol.
+
+Output:
+# Ride Out the Craving Wave
+
+Cravings to drink can feel strong, but they are usually time-limited. A craving may be triggered by a place, person, time, emotion, thought, or body feeling. Having an urge does not mean you must act on it or that you have failed. This worksheet will help you notice a craving, ride it out, and choose your next step.
+
+## 1. Notice the craving
+
+Think of a recent craving, or use your current experience if you have one.
+
+**What was happening just before the craving?**  
+Check any that fit:
+
+- [ ] I saw or smelled alcohol
+- [ ] Someone else was drinking
+- [ ] I was near a place linked with drinking
+- [ ] I was with certain people
+- [ ] It was a certain time, day, or event
+- [ ] I felt stressed, angry, lonely, bored, tired, excited, or proud
+- [ ] I noticed a body feeling, such as tension, shakiness, or a headache
+- [ ] I had a thought about drinking
+- [ ] Other: ___________________________________________
+
+**My craving intensity, from 0 to 10:** ______
+
+**Where do you notice it in your body?**  
+____________________________________________________  
+**What does it feel like?**  
+____________________________________________________
+
+## 2. Practice “urge surfing”
+
+Urge surfing means noticing the craving without fighting it or obeying it. Imagine the urge as a wave. It rises, reaches a peak, and changes over time.
+
+1. Sit with both feet on the floor. Take three slow breaths.
+2. Notice the body area where the craving is strongest.
+3. Describe it without judging it:  
+   “I notice tightness in my chest.”  
+   “I notice thoughts about having a drink.”  
+   “This is an urge. It is uncomfortable, and it can change.”
+4. Watch for small changes in the feeling. You do not have to make it disappear. Your task is to observe it and allow time to pass.
+5. Remind yourself: **“I can wait before making any decision.”**
+
+After two or three minutes, rate the craving again.
+
+**New intensity, from 0 to 10:** ______
+
+**What changed, even slightly?**  
+____________________________________________________
+
+## 3. Choose a safe next step
+
+For the next 15 minutes, I will:
+
+- [ ] Move to a different place
+- [ ] Contact a supportive person
+- [ ] Take a shower, walk, or do another activity
+- [ ] Eat or drink something nonalcoholic
+- [ ] Rest or use slow breathing
+- [ ] Review my reasons for changing my alcohol use
+- [ ] Other: ___________________________________________
+
+**If the craving returns, I can repeat the wave exercise and delay the decision again.**
+
+If you may be at risk of unsafe withdrawal, severe distress, or immediate harm, seek urgent medical or emergency support rather than trying to manage it alone.
+
+---
+
+## Source Documentation
+
+**Primary therapeutic domain:** Craving management and relapse prevention  
+**Selected skill:** Urge surfing, craving awareness, trigger identification, and delay of action
+
+- **Cognitive-Behavioral Coping Skills Therapy Manual, doc_id 4, `manuals/match03_redact.pdf`, Session 2: “Coping With Cravings and Urges to Drink,” pp. 27–29, chunks 526–529 and 531.** Supports psychoeducation that cravings are common and time-limited, identification of external and internal triggers, urge surfing, body awareness, and observing changes in craving.
+- **Brief Counseling for Marijuana Dependence, doc_id 6, `manuals/bcmd_redact.pdf`, Section VI, Session 5, Form 5A and Form 5B, chunks 977–981 and 1049–1050.** Supports the wave metaphor, coping planning, self-monitoring of craving intensity, and urge-surfing instructions adapted for alcohol use.
+- **TIP 65, doc_id 8, `manuals/counseling_approaches...` source metadata, Chapter 3, “Using Traditional CBT to Support Recovery,” chunk 1932.** Supports mindfulness-based awareness and acceptance of craving sensations without judgment or automatic substance use.
